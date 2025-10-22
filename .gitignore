@@ -1,0 +1,18 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Données 
+*.csv
+*.zip
+*.json
+
+# VSCode
+.vscode/
+
+# Docker
+.docker/
+
+# Fichiers système
+.DS_Store

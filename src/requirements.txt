@@ -1,0 +1,4 @@
+pandas
+sqlalchemy
+psycopg2-binary # Le "driver" Python pour Postgres
+minio           # Le "driver" Python pour MinIO
